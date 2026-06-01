@@ -1,4 +1,4 @@
-<x-layouts.guest>
+<x-guest-layout>
     <h2 class="text-xl font-bold text-gray-800 mb-6 text-center">Reset Password</h2>
 
     <form method="POST" action="{{ route('password.store') }}" class="space-y-4">
@@ -30,4 +30,4 @@
             <x-primary-button>{{ __('Reset Password') }}</x-primary-button>
         </div>
     </form>
-</x-layouts.guest>
+</x-guest-layout>

@@ -1,4 +1,4 @@
-<x-layouts.guest>
+<x-guest-layout>
     <div class="mb-4 text-sm text-gray-600">
         {{ __('Lupa password? Masukkan email Anda dan kami akan mengirim link reset password.') }}
     </div>
@@ -23,4 +23,4 @@
             <x-primary-button>{{ __('Kirim Link Reset') }}</x-primary-button>
         </div>
     </form>
-</x-layouts.guest>
+</x-guest-layout>

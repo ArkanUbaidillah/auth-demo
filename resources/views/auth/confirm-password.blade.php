@@ -1,4 +1,4 @@
-<x-layouts.guest>
+<x-guest-layout>
     <div class="mb-4 text-sm text-gray-600">
         {{ __('Ini adalah area aman. Konfirmasi password Anda sebelum melanjutkan.') }}
     </div>
@@ -15,4 +15,4 @@
             <x-primary-button>{{ __('Konfirmasi') }}</x-primary-button>
         </div>
     </form>
-</x-layouts.guest>
+</x-guest-layout>

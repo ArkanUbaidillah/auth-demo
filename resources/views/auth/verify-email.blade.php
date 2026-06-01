@@ -1,4 +1,4 @@
-<x-layouts.guest>
+<x-guest-layout>
     <div class="mb-4 text-sm text-gray-600">
         {{ __('Terima kasih sudah mendaftar! Sebelum mulai, tolong verifikasi email Anda dengan klik link yang kami kirim.') }}
     </div>
@@ -21,4 +21,4 @@
             </button>
         </form>
     </div>
-</x-layouts.guest>
+</x-guest-layout>
